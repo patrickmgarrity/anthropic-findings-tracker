@@ -1,7 +1,7 @@
 This project tracks anthropics findings reported on the [Anthropic disclosure ledger](https://red.anthropic.com/2026/cvd/ledger/) for research purposes. It collects data from the ledger and generates several data formats including csv and json along with a changelog from each run.
 
 <!-- METRICS:START -->
-**Days since last change:** 32 | **Days since last addition:** 34
+**Days since last change:** 32 | **Days since last addition:** 35
 
 | Metric | Findings |
 | :--- | :---: |
@@ -17,10 +17,10 @@ This project tracks anthropics findings reported on the [Anthropic disclosure le
 | :--- | :---: |
 | Past 90-day deadline — revealed | 237 |
 | Past 90-day deadline — not yet revealed | 5,869 |
-| Due in the next 1 day | 5 |
-| Due in the next 3 days | 13 |
+| Due in the next 1 day | 10 |
+| Due in the next 3 days | 16 |
 | Due in the next 7 days | 23 |
-| Due in the next 30 days | 540 |
+| Due in the next 30 days | 576 |
 <!-- DEADLINES:END -->
 
 ![90-Day Disclosure Deadline vs. Patch Released](https://github.com/patrickmgarrity/anthropic-findings-tracker/blob/main/data/disclosure.png)
